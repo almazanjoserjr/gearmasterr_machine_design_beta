@@ -2,7 +2,6 @@
   "name": "Machine Design Cheat Code · GEARMASTERR",
   "short_name": "GEARMASTERR",
   "description": "Machine Design formulas, drawings and terms reviewer for the ME board exam.",
-  "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
